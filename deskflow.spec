@@ -27,6 +27,7 @@ BuildRequires:  pkgconfig(Qt6Network)
 BuildRequires:  pkgconfig(tomlplusplus)
 BuildRequires:  qt6-qtbase-theme-gtk3
 BuildRequires:  pkgconfig(openssl)
+BuildRequires:	cmake(Qt6LinguistTools)
 BuildRequires:  pkgconfig(gtest)
 
 %description
