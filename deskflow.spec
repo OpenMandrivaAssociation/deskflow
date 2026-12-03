@@ -64,6 +64,8 @@ sed -i 's/auto \*name = X509_get_subject_name(cert);/X509_NAME *name = const_cas
 %{_bindir}/deskflow*
 %{_datadir}/applications/org.deskflow.deskflow.desktop
 %{_iconsdir}/hicolor/512x512/apps/org.deskflow.deskflow.png
+%{_iconsdir}/hicolor/symbolic/apps/org.deskflow.deskflow-symbolic.svg
+%{_datadir}/deskflow/
 %{_mandir}/man1/deskflow*
 %{_datadir}/metainfo/org.deskflow.deskflow.metainfo.xml
 
