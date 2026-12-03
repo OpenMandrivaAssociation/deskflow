@@ -52,6 +52,10 @@ Share a single keyboard and mouse between multiple computers
 %prep
 %autosetup -p1
 
+# X509_get_subject_name returns const X509_NAME * in OpenSSL 4. The name
+# belongs to the certificate this function just created.
+sed -i 's/auto \*name = X509_get_subject_name(cert);/X509_NAME *name = const_cast<X509_NAME *>(X509_get_subject_name(cert));/' src/lib/net/SecureUtils.cpp
+
 %files
 %license LICENSE
 %{_datadir}/licenses/deskflow/LICENSE_EXCEPTION
