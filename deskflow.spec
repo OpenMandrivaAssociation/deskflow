@@ -60,8 +60,7 @@ sed -i 's/auto \*name = X509_get_subject_name(cert);/X509_NAME *name = const_cas
 %files
 %license LICENSE
 %{_datadir}/licenses/deskflow/LICENSE_EXCEPTION
-%doc %{_docdir}/deskflow/html/
-%exclude %{_docdir}/deskflow/html/search/pages_*.js
+%doc %{_docdir}/deskflow/
 %{_bindir}/deskflow*
 %{_datadir}/applications/org.deskflow.deskflow.desktop
 %{_iconsdir}/hicolor/512x512/apps/org.deskflow.deskflow.png
