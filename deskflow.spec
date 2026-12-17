@@ -5,7 +5,7 @@
 #define devname %mklibname deskflow -d
 
 Name:		deskflow
-Version:	1.26.0
+Version:	1.27.0
 Release:	1
 Source0:	https://github.com/deskflow/deskflow/archive/v%{version}/%{name}-v%{version}.tar.gz
 Summary:	Share a single keyboard and mouse between multiple computers
