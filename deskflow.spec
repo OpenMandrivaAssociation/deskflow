@@ -23,6 +23,7 @@ BuildRequires:  cli11-devel
 BuildRequires:  help2man
 BuildRequires:  pkgconfig(Qt6Test)
 BuildRequires:  pkgconfig(xkbfile)
+BuildRequires:  pkgconfig(xkbregistry)
 BuildRequires:  pkgconfig(Qt6Network)
 BuildRequires:  pkgconfig(tomlplusplus)
 BuildRequires:  qt6-qtbase-theme-gtk3
